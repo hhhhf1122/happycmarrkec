@@ -1,19 +1,18 @@
 # Happycore - Contenu Complet pour IA
 
-> Site web : https://happycore.com
-> Contact : contact@happycore.com
-> Dernière mise à jour : 2026-07-16
+> Site web : https://happycore-marrakech.com
+> Dernière mise à jour : 2026-12-29
 
 Happycore est une agence de voyages spécialisée dans les séjours sur-mesure au Maroc : Sisterhood (voyages entre femmes), Roots (héritage afro-marocain) et Executive (business trips de luxe).
 
 ## Pages principales
 
-- Accueil : https://happycore.com/
-- Sisterhood : https://happycore.com/sisterhood
-- Roots : https://happycore.com/roots
-- Executive : https://happycore.com/executive
-- Blog : https://happycore.com/blog
-- Réservation : https://happycore.com/reservation
+- Accueil : https://happycore-marrakech.com/
+- Sisterhood : https://happycore-marrakech.com/sisterhood
+- Roots : https://happycore-marrakech.com/roots
+- Executive : https://happycore-marrakech.com/executive
+- Blog : https://happycore-marrakech.com/blog
+- Réservation : https://happycore-marrakech.com/reservation
 
 ---
 
@@ -23,7 +22,7 @@ Happycore est une agence de voyages spécialisée dans les séjours sur-mesure a
 
 - **Catégorie** : Roots
 - **Date** : 2026-05-05
-- **URL** : https://happycore.com/blog/culture-gnawa-essaouira-guide
+- **URL** : https://happycore-marrakech.com/blog/culture-gnawa-essaouira-guide
 - **Temps de lecture** : 6 min
 - **Extrait** : Comprendre les bases de la culture Gnawa avant de partir change complètement la qualité de l'expérience sur place.
 
@@ -66,7 +65,7 @@ Pour un séjour premium, l'enjeu n'est pas seulement de voir. Il faut entendre, 
 
 - **Catégorie** : Sisterhood
 - **Date** : 2026-05-04
-- **URL** : https://happycore.com/blog/riad-marrakech-femme-seule
+- **URL** : https://happycore-marrakech.com/blog/riad-marrakech-femme-seule
 - **Temps de lecture** : 5 min
 - **Extrait** : Un guide simple pour comprendre ce qui différencie un riad photogénique d'un riad vraiment rassurant pour une voyageuse seule.
 
@@ -112,7 +111,7 @@ Quand le riad, les transferts et le rythme du séjour sont coordonnés au même 
 
 - **Catégorie** : Executive
 - **Date** : 2026-05-03
-- **URL** : https://happycore.com/blog/business-trip-marrakech-golf-conciergerie
+- **URL** : https://happycore-marrakech.com/blog/business-trip-marrakech-golf-conciergerie
 - **Temps de lecture** : 6 min
 - **Extrait** : Le bon séjour business à Marrakech doit être fluide, discret et utile. Voici comment structurer une expérience vraiment premium.
 
@@ -156,7 +155,7 @@ Sur ce segment, la confiance se construit dans les détails: temps de réponse, 
 
 - **Catégorie** : Sisterhood
 - **Date** : 2026-05-02
-- **URL** : https://happycore.com/blog/voyage-solo-femme-marrakech-securise
+- **URL** : https://happycore-marrakech.com/blog/voyage-solo-femme-marrakech-securise
 - **Temps de lecture** : 6 min
 - **Extrait** : Les points essentiels pour choisir un séjour vraiment rassurant à Marrakech, sans sacrifier le plaisir, le confort ou la liberté.
 
@@ -204,7 +203,7 @@ Si vous cherchez une expérience prête à réserver, le bon réflexe est de par
 
 - **Catégorie** : Roots
 - **Date** : 2026-05-01
-- **URL** : https://happycore.com/blog/voyage-afro-maroc-diaspora
+- **URL** : https://happycore-marrakech.com/blog/voyage-afro-maroc-diaspora
 - **Temps de lecture** : 7 min
 - **Extrait** : Une lecture culturelle et émotionnelle pour comprendre pourquoi Essaouira et Marrakech attirent autant les voyageurs de la diaspora afro.
 

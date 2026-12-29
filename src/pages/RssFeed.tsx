@@ -10,8 +10,8 @@ export default function RssFeed() {
   const items = sortedPosts.map((post) => `
     <item>
       <title>${escapeXml(post.title)}</title>
-      <link>https://happycore.com/blog/${post.slug}</link>
-      <guid>https://happycore.com/blog/${post.slug}</guid>
+      <link>https://happycore-marrakech.com/blog/${post.slug}</link>
+      <guid>https://happycore-marrakech.com/blog/${post.slug}</guid>
       <pubDate>${new Date(post.publishedAt).toUTCString()}</pubDate>
       <description>${escapeXml(post.excerpt)}</description>
       <category>${escapeXml(post.category)}</category>
@@ -22,11 +22,11 @@ export default function RssFeed() {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Happycore - Blog</title>
-    <link>https://happycore.com/</link>
+    <link>https://happycore-marrakech.com/</link>
     <description>Guides et inspirations pour voyager au Maroc</description>
     <language>fr</language>
     <lastBuildDate>${now}</lastBuildDate>
-    <atom:link href="https://happycore.com/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://happycore-marrakech.com/rss.xml" rel="self" type="application/rss+xml" />
     ${items}
   </channel>
 </rss>`;

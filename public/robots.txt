@@ -16,4 +16,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://happycore.com/sitemap.xml
+Sitemap: https://happycore-marrakech.com/sitemap.xml

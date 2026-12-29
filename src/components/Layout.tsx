@@ -7,6 +7,7 @@ import LanguageSwitcher from './LanguageSwitcher';
 import { ToastContainer } from './Toast';
 import { useI18n } from '../i18n/I18nProvider';
 import { openMailto } from '../lib/mailto';
+import { CONTACT_EMAIL } from '../lib/contact';
 
 export default function Layout() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -16,12 +17,17 @@ export default function Layout() {
 
   const handleContactClick = (e: React.MouseEvent) => {
     e.preventDefault();
-    openMailto(t('footer.email'));
+    openMailto(CONTACT_EMAIL);
   };
 
   useEffect(() => {
     setIsMenuOpen(false);
   }, [location]);
+
+  const experience = ['/sisterhood', '/roots', '/executive'].includes(location.pathname)
+    ? `?experience=${location.pathname.slice(1)}`
+    : '';
+  const reserveLink = `/reservation${experience}`;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -96,7 +102,7 @@ export default function Layout() {
           <div className="hidden lg:flex items-center gap-3">
             <LanguageSwitcher dark={!isScrolled && location.pathname === '/'} />
             <Link
-              to="/sisterhood"
+              to={reserveLink}
               className={`inline-flex items-center px-5 py-2.5 rounded-full text-[11px] font-semibold uppercase tracking-[0.15em] transition-all duration-300 ${
                 isScrolled || location.pathname !== '/'
                   ? 'bg-stone-900 text-white hover:bg-stone-800'
@@ -200,7 +206,7 @@ export default function Layout() {
                   className="mt-12"
                 >
                   <Link
-                    to="/sisterhood"
+                    to={reserveLink}
                     className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-full bg-white text-stone-900 font-semibold text-sm uppercase tracking-[0.15em] hover:bg-stone-100 transition-colors"
                   >
                     {t('reserve')}
@@ -215,9 +221,9 @@ export default function Layout() {
                 className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pt-8 border-t border-white/10 text-xs text-stone-400 uppercase tracking-[0.15em]"
               >
                 <span>{t('common.location')}</span>
-                <a href={`mailto:${t('footer.email')}`} onClick={handleContactClick} className="hover:text-white transition-colors break-all">
-                  {t('footer.email')}
-                </a>
+                {CONTACT_EMAIL && <a href={`mailto:${CONTACT_EMAIL}`} onClick={handleContactClick} className="hover:text-white transition-colors break-all">
+                  {CONTACT_EMAIL}
+                </a>}
               </motion.div>
             </div>
           </motion.div>
@@ -263,11 +269,11 @@ export default function Layout() {
           <div className="md:col-span-3">
             <span className="block text-[10px] font-semibold text-stone-600 uppercase tracking-[0.2em] mb-8">{t('footer.contactConcierge')}</span>
             <ul className="space-y-5 text-sm tracking-wide break-words">
-              <li>
-                <a href={`mailto:${t('footer.email')}`} onClick={handleContactClick} className="hover:text-white transition-colors duration-300 inline-block break-all">
-                  {t('footer.email')}
+              {CONTACT_EMAIL && <li>
+                <a href={`mailto:${CONTACT_EMAIL}`} onClick={handleContactClick} className="hover:text-white transition-colors duration-300 inline-block break-all">
+                  {CONTACT_EMAIL}
                 </a>
-              </li>
+              </li>}
               <li>
                 <a href={`https://wa.me/${import.meta.env.VITE_WHATSAPP_NUMBER || '212600000000'}`} target="_blank" rel="noreferrer noopener" className="hover:text-white transition-colors duration-300 inline-block">
                   {t('footer.whatsapp')}

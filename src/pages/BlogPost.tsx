@@ -55,9 +55,9 @@ function buildBreadcrumbSchema(post: { title: string; slug: string }) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Happycore", "item": "https://happycore.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://happycore.com/blog" },
-      { "@type": "ListItem", "position": 3, "name": post.title, "item": `https://happycore.com/blog/${post.slug}` }
+      { "@type": "ListItem", "position": 1, "name": "Happycore", "item": "https://happycore-marrakech.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://happycore-marrakech.com/blog" },
+      { "@type": "ListItem", "position": 3, "name": post.title, "item": `https://happycore-marrakech.com/blog/${post.slug}` }
     ]
   };
 }
@@ -167,7 +167,7 @@ export default function BlogPost() {
       />
       <div className="mx-auto max-w-4xl px-6 py-20 md:px-12">
         <div className="mb-14 flex items-center justify-between border-b border-stone-200 pb-6 text-sm text-stone-500">
-          <span>{t('blog.keyword')}: {post.keyword}</span>
+          <span>{post.category}</span>
           <span>{new Date(post.publishedAt).toLocaleDateString('fr-FR')}</span>
         </div>
 

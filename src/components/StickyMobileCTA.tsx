@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { useWhatsAppHref } from '../lib/whatsapp';
 import { useI18n } from '../i18n/I18nProvider';
 
@@ -14,17 +14,17 @@ export default function StickyMobileCTA() {
   const ctaConfig: Record<string, { label: string; formUrl: string; color: string }> = {
     '/sisterhood': {
       label: t('stickyCTA.sisterhood'),
-      formUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScX_x.../viewform',
+      formUrl: '/reservation?experience=sisterhood',
       color: 'bg-rose-600 text-white'
     },
     '/roots': {
       label: t('stickyCTA.roots'),
-      formUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScX_y.../viewform',
+      formUrl: '/reservation?experience=roots',
       color: 'bg-[#E6C687] text-emerald-950'
     },
     '/executive': {
       label: t('stickyCTA.executive'),
-      formUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScX_z.../viewform',
+      formUrl: '/reservation?experience=executive',
       color: 'bg-blue-600 text-white'
     }
   };
@@ -41,14 +41,12 @@ export default function StickyMobileCTA() {
       dir="ltr"
     >
       <div className="flex gap-2 max-w-md mx-auto">
-        <a
-          href={config.formUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+        <Link
+          to={config.formUrl}
           className={`flex-1 ${config.color} font-semibold py-3 px-3 rounded-full text-center text-xs sm:text-sm transition-transform hover:scale-[1.02] truncate`}
         >
           {config.label}
-        </a>
+        </Link>
         <a
           href={whatsappHref}
           target="_blank"

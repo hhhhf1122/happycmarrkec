@@ -10,7 +10,7 @@ import { MARRAKECH, buildPlaceSchema, buildServiceSchema } from '../lib/schemas'
 
 export default function Executive() {
   const { t } = useI18n();
-  const FORM_URL = "/reservation";
+  const FORM_URL = "/reservation?experience=executive";
 
   const faqItems = Array.from({ length: 5 }, (_, i) => ({
     question: t(`faq.executive.${i}.question`),

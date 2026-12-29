@@ -2,19 +2,20 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { getLocalizedPosts, blogPosts } from "../src/data/blogPosts";
+import { DEFAULT_SITE_URL } from "../src/lib/site";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.resolve(__dirname, "../public");
-const SITE_URL = "https://happycore.com";
+const SITE_URL = DEFAULT_SITE_URL;
 
 function escapeXml(unsafe: string) {
   return unsafe.replace(/[<>&'"]/g, (c) => {
     switch (c) {
-      case "<": return "<";
-      case ">": return ">";
-      case "&": return "&";
-      case "'": return "'";
-      case '"': return '"';
+      case "<": return "&lt;";
+      case ">": return "&gt;";
+      case "&": return "&amp;";
+      case "'": return "&apos;";
+      case '"': return "&quot;";
       default: return c;
     }
   });
@@ -38,8 +39,6 @@ function generateLlmsTxt() {
   return `# Happycore - Voyages Stratégiques & Culturels au Maroc
 
 > Site web : ${SITE_URL}
-> Contact : contact@happycore.com
-> WhatsApp : +212 600-000000
 
 Happycore est une agence de voyages spécialisée dans les séjours sur-mesure au Maroc : Sisterhood (voyages entre femmes), Roots (héritage afro-marocain) et Executive (business trips de luxe).
 
@@ -108,7 +107,6 @@ ${faqBody}
   return `# Happycore - Contenu Complet pour IA
 
 > Site web : ${SITE_URL}
-> Contact : contact@happycore.com
 > Dernière mise à jour : ${new Date().toISOString().split("T")[0]}
 
 Happycore est une agence de voyages spécialisée dans les séjours sur-mesure au Maroc : Sisterhood (voyages entre femmes), Roots (héritage afro-marocain) et Executive (business trips de luxe).

@@ -10,7 +10,7 @@ import { MARRAKECH, ESSAOUIRA, buildPlaceSchema, buildTouristAttractionSchema } 
 
 export default function Roots() {
   const { t } = useI18n();
-  const FORM_URL = "/reservation";
+  const FORM_URL = "/reservation?experience=roots";
 
   const faqItems = Array.from({ length: 5 }, (_, i) => ({
     question: t(`faq.roots.${i}.question`),

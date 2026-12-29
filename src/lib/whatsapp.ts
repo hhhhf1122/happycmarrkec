@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
+import { visitOrigin } from './origin';
 
 const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || '212600000000';
 
@@ -45,7 +46,8 @@ function pickMessage(pathname: string, locale: string): string {
 }
 
 export function buildWhatsAppUrl(pathname: string, locale: string, customText?: string) {
-  const text = customText || pickMessage(pathname, locale);
+  const from = visitOrigin();
+  const text = (customText || pickMessage(pathname, locale)) + (from ? ` (via ${from})` : '');
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 }
 
