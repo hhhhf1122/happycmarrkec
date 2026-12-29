@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { LOCALES } from '../i18n/translations';
+import { DEFAULT_SITE_URL } from '../lib/site';
 
 type SEOMeta = {
   title: string;
@@ -12,7 +13,7 @@ type SEOMeta = {
   noindex?: boolean;
 };
 
-const SITE_URL = import.meta.env.VITE_SITE_URL || 'https://happycore.com';
+const SITE_URL = import.meta.env.VITE_SITE_URL || DEFAULT_SITE_URL;
 const BRAND = import.meta.env.VITE_BRAND_NAME || 'Happycore';
 const DEFAULT_IMAGE =
   'https://images.pexels.com/photos/37441974/pexels-photo-37441974.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=630&w=1200';

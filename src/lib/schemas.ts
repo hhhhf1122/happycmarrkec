@@ -1,6 +1,7 @@
+import { DEFAULT_SITE_URL } from "./site";
 // src/lib/schemas.ts
 
-const SITE_URL = import.meta.env.VITE_SITE_URL || "https://happycore.com";
+const SITE_URL = import.meta.env.VITE_SITE_URL || DEFAULT_SITE_URL;
 const BRAND = import.meta.env.VITE_BRAND_NAME || "Happycore";
 
 // Coordonnées géographiques

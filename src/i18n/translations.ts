@@ -38,6 +38,7 @@ export const translations = {
     and: { fr: 'et', en: 'and', ar: 'و' }
   },
   nav: {
+    blog: { fr: 'Blog', en: 'Blog', ar: 'المدونة' },
     sisterhood: { fr: 'Sisterhood', en: 'Sisterhood', ar: 'الأخوة' },
     roots: { fr: 'Roots', en: 'Roots', ar: 'الجذور' },
     executive: { fr: 'Executive', en: 'Executive', ar: 'التنفيذي' }
@@ -50,7 +51,6 @@ export const translations = {
       en: 'Redefine the art of travel. Bespoke experiences in the heart of Morocco, designed to inspire, connect and transform.',
       ar: 'أعد تعريف فن السفر. تجارب مصممة خصيصًا في قلب المغرب، مصممة للإلهام والربط والتحويل.'
     },
-    email: { fr: 'concierge@happycore.com', en: 'concierge@happycore.com', ar: 'concierge@happycore.com' },
     whatsapp: { fr: 'WhatsApp concierge', en: 'WhatsApp concierge', ar: 'واتساب الخدمة' }
   },
   trustBadges: {
@@ -129,9 +129,9 @@ export const translations = {
       ar: 'رحلة عمل استراتيجية إلى مراكش. غولف خاص، شبكة علاقات مؤهلة، خدمة كونسيرج متميزة.'
     },
     blogTitle: {
-      fr: "Des articles pensés pour capter les recherches longues et les vraies intentions de réservation.",
-      en: 'Articles designed to capture long searches and real booking intentions.',
-      ar: 'مقالات مصممة لالتقاط عمليات البحث الطويلة ونوايا الحجز الحقيقية.'
+      fr: "Nos guides pour préparer votre voyage au Maroc.",
+      en: 'Our guides to prepare your trip to Morocco.',
+      ar: 'أدلتنا لتحضير رحلتكم إلى المغرب.'
     },
     blogSubtitle: {
       fr: "Chaque article répond à une intention précise: sécurité, héritage culturel ou séjour business premium.",
@@ -386,17 +386,16 @@ export const translations = {
   },
   blog: {
     title: {
-      fr: 'Des articles pensés pour capter les recherches longues et les vraies intentions de réservation.',
-      en: 'Articles designed to capture long searches and real booking intentions.',
-      ar: 'مقالات مصممة لالتقاط عمليات البحث الطويلة ونوايا الحجز الحقيقية.'
+      fr: 'Nos guides pour préparer votre voyage au Maroc.',
+      en: 'Our guides to prepare your trip to Morocco.',
+      ar: 'أدلتنا لتحضير رحلتكم إلى المغرب.'
     },
     description: {
-      fr: "Nos contenus répondent aux questions précises que vos futurs voyageurs se posent avant d'acheter.",
-      en: 'Our content answers the specific questions your future travelers ask themselves before buying.',
-      ar: 'محتوانا يجيب على الأسئلة المحددة التي يطرحها مسافروك المستقبليون قبل الشراء.'
+      fr: "Des réponses simples aux questions que l'on se pose avant de partir.",
+      en: 'Simple answers to the questions people ask before they leave.',
+      ar: 'إجابات بسيطة عن الأسئلة التي نطرحها قبل السفر.'
     },
     editorial: { fr: 'Guides éditoriaux', en: 'Editorial guides', ar: 'أدلة تحريرية' },
-    keyword: { fr: 'Mot-cle cible', en: 'Target keyword', ar: 'الكلمة المستهدفة' },
     notFound: { fr: 'Article introuvable', en: 'Article not found', ar: 'المقال غير موجود' },
     notFoundDesc: { fr: 'Ce guide n\'existe plus.', en: 'This guide no longer exists.', ar: 'هذا الدليل لم يعد موجودًا.' },
     backToBlog: { fr: 'Retour au blog', en: 'Back to blog', ar: 'العودة إلى المدونة' },

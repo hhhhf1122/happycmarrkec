@@ -78,9 +78,6 @@ export default function BlogIndex() {
                     </div>
                     <h2 className="text-2xl font-semibold tracking-tight text-stone-950">{post.title}</h2>
                     <p className="text-sm leading-6 text-stone-600">{post.excerpt}</p>
-                    <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-stone-500">
-                      {t('blog.keyword')}: {post.keyword}
-                    </p>
                   </div>
                 </Link>
               </motion.article>

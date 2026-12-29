@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import SEO from '../components/SEO';
 import { submitToSheet } from '../lib/submitToSheet';
+import { visitOrigin } from '../lib/origin';
 import { useI18n } from '../i18n/I18nProvider';
 
 const EXPERIENCES = [
@@ -52,7 +53,12 @@ const initialState: FormState = {
 
 export default function ReservationPage() {
   const { t } = useI18n();
-  const [form, setForm] = useState<FormState>(initialState);
+  const [params] = useSearchParams();
+  const asked = params.get('experience') ?? '';
+  const [form, setForm] = useState<FormState>({
+    ...initialState,
+    experienceInterest: EXPERIENCES.includes(asked) ? asked : '',
+  });
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
 
   const toggleArrayValue = (field: 'activities', value: string) => {
@@ -70,7 +76,10 @@ export default function ReservationPage() {
     if (!form.email) return;
     setStatus('submitting');
     try {
-      await submitToSheet({ formType: 'reservation', ...form });
+      // In the message, because the sheet keeps the columns it has.
+      const from = visitOrigin();
+      const message = from ? `${form.message}\n[Vient de ${from}]`.trim() : form.message;
+      await submitToSheet({ formType: 'reservation', ...form, message });
       setStatus('success');
     } catch {
       setStatus('error');

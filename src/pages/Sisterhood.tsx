@@ -10,7 +10,7 @@ import { MARRAKECH, buildPlaceSchema, buildTouristAttractionSchema } from '../li
 
 export default function Sisterhood() {
   const { t } = useI18n();
-  const FORM_URL = "/reservation";
+  const FORM_URL = "/reservation?experience=sisterhood";
 
   const faqItems = Array.from({ length: 5 }, (_, i) => ({
     question: t(`faq.sisterhood.${i}.question`),
